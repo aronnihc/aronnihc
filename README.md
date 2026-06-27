@@ -57,6 +57,19 @@ Yes, aron started as a typo, now part of my lore.
 
 ---
 
+## how i code
+| Relates | Convention | Example |
+|---|---|---|
+| Private field | _camelCase | _id, _ext |
+| Public Property | PascalCase | UserName |
+| Method/Func | PascalCase | Check(), Calculate() |
+| Parameter | camelCase | name, userInput |
+| Local Variable | camelCase | totalScore, result |
+
+> *Good teammate, easy to follow, likes to read, prefers quality control.*
+
+---
+
 ## find me
 
 🇲🇾 &nbsp; Malaysia  💼 &nbsp; capricomedia.my@gmail.com
